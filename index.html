@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Heart of Harmony by CKPC Properties – Hosur Main Road, Bengaluru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --terra:#c1532a;--terra-dk:#8b3a1c;--terra-lt:#e8875f;
+  --cream:#f8f3ec;--warm:#fdfaf6;--ink:#1a1410;--slate:#2e2520;
+  --mid:#6b5d52;--gold:#c9a44a;--light:#efe8df;
+  --ff-s:'Playfair Display',Georgia,serif;--ff-b:'DM Sans',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--ff-b);background:var(--warm);color:var(--ink);overflow-x:hidden}
+img{max-width:100%;display:block;object-fit:cover}
+a{text-decoration:none;color:inherit}
+button,input,select{font-family:inherit;border:none;outline:none;background:none}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:14px 48px;background:rgba(26,20,16,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(193,83,42,.2);transition:padding .3s}
+.nav-brand{line-height:1.1}
+.nav-brand-top{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(248,243,236,.45)}
+.nav-brand-name{font-family:var(--ff-s);font-size:1.25rem;font-weight:700;color:var(--cream)}
+.nav-brand-by{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--terra)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(248,243,236,.6);transition:color .2s}
+.nav-links a:hover{color:var(--terra)}
+.nav-r{display:flex;align-items:center;gap:14px}
+.nav-phone{color:var(--terra);font-size:.82rem;font-weight:500}
+.btn-nav{background:var(--terra);color:#fff;font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:9px 20px;cursor:pointer;transition:background .2s,transform .2s}
+.btn-nav:hover{background:var(--terra-dk);transform:translateY(-1px)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer}
+.ham span{display:block;width:22px;height:2px;background:var(--cream)}
+
+/* HERO */
+#home{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding:100px 0 0}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hero-ov{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(26,20,16,.92) 0%,rgba(26,20,16,.75) 55%,rgba(26,20,16,.35) 100%)}
+.hero-in{position:relative;z-index:2;max-width:1280px;margin:0 auto;padding:0 48px;display:grid;grid-template-columns:1fr 390px;gap:56px;align-items:center;width:100%}
+.hero-rera{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(248,243,236,.35);margin-bottom:10px}
+.h-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(193,83,42,.16);border:1px solid rgba(193,83,42,.4);color:var(--terra);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:5px 14px;margin-bottom:18px;animation:fup .8s ease both}
+.h-badge::before{content:'';display:block;width:6px;height:6px;background:var(--terra);border-radius:50%;animation:pulse 2s ease infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+.h-loc{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(248,243,236,.55);margin-bottom:26px;display:flex;align-items:center;gap:6px;animation:fup .9s .1s ease both}
+.hero-h1{font-family:var(--ff-s);font-size:clamp(2.6rem,5vw,5rem);font-weight:400;line-height:1.08;color:var(--cream);margin-bottom:6px;animation:fup .9s .1s ease both}
+.hero-h1 em{font-style:italic;color:var(--terra)}
+.hero-h1 strong{font-weight:700}
+.h-sub{font-size:.8rem;color:rgba(248,243,236,.45);margin-bottom:28px;animation:fup .9s .15s ease both;letter-spacing:.04em}
+.h-specs{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(193,83,42,.2);border:1px solid rgba(193,83,42,.2);margin-bottom:30px;animation:fup .9s .2s ease both}
+.h-spec{background:rgba(26,20,16,.72);backdrop-filter:blur(4px);padding:14px 16px}
+.h-spec-v{font-family:var(--ff-s);font-size:1.45rem;font-weight:700;color:var(--terra);display:block}
+.h-spec-l{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(248,243,236,.4);margin-top:2px}
+.h-acts{display:flex;gap:12px;animation:fup .9s .3s ease both}
+.btn-p{background:var(--terra);color:#fff;font-size:.73rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:14px 30px;cursor:pointer;white-space:nowrap;transition:background .25s,transform .2s}
+.btn-p:hover{background:var(--terra-dk);transform:translateY(-2px)}
+.btn-o{border:1px solid rgba(193,83,42,.5);color:var(--terra);font-size:.73rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:14px 30px;cursor:pointer;white-space:nowrap;transition:background .25s,transform .2s}
+.btn-o:hover{background:rgba(193,83,42,.1);transform:translateY(-2px)}
+.h-disc{font-size:.6rem;color:rgba(248,243,236,.22);margin-top:14px;letter-spacing:.04em;animation:fup .9s .35s ease both}
+@keyframes fup{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fleft{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:translateX(0)}}
+
+/* HERO CARD */
+.hcard{background:rgba(253,250,246,.97);padding:34px 30px;position:relative;animation:fleft 1s .3s ease both}
+.hcard::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--terra),var(--terra-lt))}
+.hc-eye{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:4px}
+.hc-ttl{font-family:var(--ff-s);font-size:1.35rem;font-weight:600;color:var(--ink);margin-bottom:3px}
+.hc-sub{font-size:.72rem;color:var(--mid);margin-bottom:18px}
+.fw{position:relative;margin-bottom:14px}
+.fw input,.fw select{width:100%;border-bottom:1.5px solid #d5cdc6;padding:11px 0 7px;font-size:.85rem;color:var(--ink);background:transparent;transition:border-color .25s}
+.fw input:focus,.fw select:focus{border-color:var(--terra)}
+.fw label{position:absolute;top:11px;left:0;font-size:.72rem;color:var(--mid);pointer-events:none;transition:top .2s,font-size .2s,color .2s}
+.fw input:focus~label,.fw input:not(:placeholder-shown)~label{top:-4px;font-size:.62rem;color:var(--terra)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fsub{width:100%;background:var(--ink);color:var(--cream);font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:13px;margin-top:8px;cursor:pointer;transition:background .25s,transform .2s}
+.fsub:hover{background:var(--slate);transform:translateY(-2px)}
+.hc-perks{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}
+.perk{font-size:.68rem;color:var(--mid);display:flex;align-items:center;gap:5px}
+.perk::before{content:'✔';color:var(--terra);font-size:.63rem}
+.fdis{font-size:.6rem;color:#a09888;margin-top:10px;line-height:1.55}
+
+/* TICKER */
+.ticker{background:var(--terra);overflow:hidden;padding:10px 0}
+.ticker-in{display:flex;gap:64px;animation:tick 30s linear infinite;white-space:nowrap}
+.t-item{font-size:.68rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:#fff;flex-shrink:0}
+.t-sep{color:rgba(255,255,255,.35)}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* KEYFACTS */
+#keyfacts{background:var(--ink);padding:0}
+.kf-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:rgba(193,83,42,.18)}
+.kf{background:#1e1710;padding:28px 20px;text-align:center;transition:background .3s}
+.kf:hover{background:#251c14}
+.kf-v{font-family:var(--ff-s);font-size:1.9rem;font-weight:700;color:var(--terra);display:block}
+.kf-l{font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;color:rgba(248,243,236,.4);margin-top:5px;line-height:1.4}
+
+/* SECTIONS COMMON */
+section{padding:90px 0}
+.con{max-width:1280px;margin:0 auto;padding:0 48px}
+.eye{display:flex;align-items:center;gap:10px;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);margin-bottom:12px}
+.eye::before{content:'';display:block;width:26px;height:1.5px;background:var(--terra)}
+.sec-h2{font-family:var(--ff-s);font-size:clamp(1.8rem,3vw,2.8rem);font-weight:400;line-height:1.18;color:var(--ink)}
+.sec-h2 em{font-style:italic;color:var(--mid)}
+.div{width:46px;height:2.5px;background:var(--terra);margin:18px 0 28px}
+
+/* OVERVIEW */
+#overview{background:var(--cream)}
+.ov-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.ov-body{font-size:.9rem;line-height:1.9;color:#5a4f47;margin-bottom:16px}
+.ov-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:32px;background:rgba(193,83,42,.12)}
+.pill{background:var(--cream);padding:18px 16px;border-bottom:2px solid transparent;transition:border-color .3s}
+.pill:hover{border-color:var(--terra)}
+.pill-v{font-family:var(--ff-s);font-size:1.7rem;font-weight:700;color:var(--terra)}
+.pill-l{font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);margin-top:3px}
+.ov-imgs{position:relative}
+.ov-main{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ov-float{position:absolute;bottom:-24px;right:-24px;width:50%;aspect-ratio:1;object-fit:cover;border:4px solid var(--warm)}
+.ov-tag{position:absolute;top:24px;left:-24px;background:var(--terra);color:#fff;padding:16px 18px}
+.ov-tag-big{font-family:var(--ff-s);font-size:1.7rem;font-weight:700}
+.ov-tag-sm{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+.ov-feat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.ov-feat{display:flex;align-items:flex-start;gap:10px;font-size:.82rem;color:#5a4f47}
+.ov-feat::before{content:'▸';color:var(--terra);flex-shrink:0;margin-top:1px}
+
+/* GALLERY */
+#gallery{background:var(--ink);padding:72px 0}
+.gal-h{font-family:var(--ff-s);font-size:clamp(1.6rem,2.4vw,2.3rem);font-weight:400;color:var(--cream);margin-bottom:4px}
+.gal-sub{font-size:.78rem;color:rgba(248,243,236,.38);margin-bottom:36px;letter-spacing:.06em}
+.gal-grid{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:320px 220px;gap:4px}
+.gi{overflow:hidden;position:relative;cursor:pointer}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gi:hover img{transform:scale(1.05)}
+.gi-0{grid-column:1/3;grid-row:1}
+.gi-1{grid-column:3;grid-row:1}
+.gi-2,.gi-3,.gi-4{grid-row:2}
+.gi-cap{position:absolute;bottom:0;left:0;right:0;padding:12px 16px;background:linear-gradient(transparent,rgba(26,20,16,.82));color:rgba(248,243,236,.8);font-size:.67rem;letter-spacing:.08em;text-transform:uppercase;opacity:0;transition:opacity .3s}
+.gi:hover .gi-cap{opacity:1}
+.gal-row2{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:4px}
+.gal-row2 img{width:100%;height:180px;object-fit:cover;transition:transform .5s}
+.gal-row2 img:hover{transform:scale(1.03)}
+
+/* HIGHLIGHTS */
+#highlights{background:var(--cream)}
+.hl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:16px;background:rgba(193,83,42,.1)}
+.hl{background:var(--cream);padding:38px 30px;border-bottom:2px solid transparent;transition:background .3s,border-color .3s;position:relative;overflow:hidden}
+.hl:hover{background:var(--warm);border-color:var(--terra)}
+.hl-num{font-family:var(--ff-s);font-size:5rem;font-weight:700;color:rgba(193,83,42,.07);position:absolute;top:8px;right:14px;line-height:1}
+.hl-ico{font-size:1.5rem;margin-bottom:16px}
+.hl-ttl{font-family:var(--ff-s);font-size:1.15rem;font-weight:600;color:var(--ink);margin-bottom:8px}
+.hl-body{font-size:.78rem;color:var(--mid);line-height:1.75}
+
+/* PRICING */
+#pricing{background:var(--slate)}
+.pr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:rgba(193,83,42,.15);margin-top:16px}
+.pc{background:#241c17;padding:42px 34px;position:relative;border-bottom:2px solid transparent;transition:background .3s,border-color .3s}
+.pc:hover{background:#2e2318;border-color:var(--terra)}
+.pc-label{display:inline-block;background:var(--terra);color:#fff;font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;padding:3px 11px;margin-bottom:14px}
+.pc-type{font-family:var(--ff-s);font-size:1.55rem;font-weight:400;color:var(--cream);margin-bottom:3px}
+.pc-size{font-size:.77rem;color:rgba(248,243,236,.4);margin-bottom:18px;letter-spacing:.04em}
+.pc-amt{font-family:var(--ff-s);font-size:2.5rem;font-weight:700;color:var(--terra);line-height:1;margin-bottom:5px}
+.pc-from{font-size:.68rem;color:rgba(248,243,236,.38);margin-bottom:24px}
+.pc-feats{list-style:none}
+.pc-feats li{font-size:.8rem;color:rgba(248,243,236,.52);padding:7px 0;border-bottom:1px solid rgba(248,243,236,.05);display:flex;align-items:center;gap:9px}
+.pc-feats li::before{content:'';display:block;width:4px;height:4px;background:var(--terra);border-radius:50%;flex-shrink:0}
+.pc-btn{display:inline-block;margin-top:24px;border:1px solid rgba(193,83,42,.4);color:var(--terra);font-size:.68rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:10px 24px;cursor:pointer;transition:background .25s}
+.pc-btn:hover{background:rgba(193,83,42,.12)}
+.pr-note{font-size:.68rem;color:rgba(248,243,236,.28);margin-top:20px;text-align:center}
+
+/* AMENITIES */
+#amenities{background:var(--warm)}
+.am-tabs{display:flex;gap:2px;flex-wrap:wrap;margin-bottom:2px}
+.tab{background:var(--light);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mid);padding:9px 20px;cursor:pointer;transition:background .2s,color .2s}
+.tab.on,.tab:hover{background:var(--terra);color:#fff}
+.am-sec{display:none}
+.am-sec.on{display:block}
+.am-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(193,83,42,.08);margin-top:2px}
+.ac{background:var(--warm);padding:26px 20px;display:flex;flex-direction:column;gap:8px;border-bottom:2px solid transparent;transition:transform .25s,border-color .25s}
+.ac:hover{transform:translateY(-3px);border-color:var(--terra)}
+.ac-ico{font-size:1.3rem}
+.ac-nm{font-size:.8rem;font-weight:600;color:var(--ink)}
+.am-imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:28px}
+.am-imgs img{width:100%;height:200px;object-fit:cover}
+
+/* LOCATION */
+#location{background:var(--cream)}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.loc-map{width:100%;aspect-ratio:4/3;overflow:hidden}
+.loc-map iframe{width:100%;height:100%;border:0}
+.cat-head{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);margin-top:18px;margin-bottom:5px;font-weight:600}
+.conn-list{list-style:none}
+.conn-item{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #ddd6cc}
+.conn-name{font-size:.83rem;font-weight:500;color:var(--ink)}
+.conn-dist{font-size:.72rem;color:var(--mid)}
+.conn-time{font-family:var(--ff-s);font-size:.95rem;font-weight:600;color:var(--terra);white-space:nowrap}
+.loc-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+.loc-tag{background:var(--warm);border:1px solid #d8d0c8;font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;color:var(--mid);padding:5px 11px}
+
+/* SPECIFICATIONS */
+#specifications{background:var(--ink)}
+.sp-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:rgba(193,83,42,.15);margin-top:16px}
+.sc{background:#1e1710;padding:32px 30px}
+.sc-h{font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--terra);margin-bottom:18px;font-weight:600;border-bottom:1px solid rgba(193,83,42,.22);padding-bottom:9px}
+.sc-list{list-style:none}
+.sc-list li{font-size:.8rem;color:rgba(248,243,236,.55);padding:6px 0;border-bottom:1px solid rgba(248,243,236,.04);display:flex;gap:9px}
+.sc-list li::before{content:'▸';color:var(--terra);flex-shrink:0;margin-top:1px}
+.sc-list li strong{color:rgba(248,243,236,.82);font-weight:500;min-width:115px;flex-shrink:0}
+
+/* DEVELOPER */
+#developer{background:var(--cream)}
+.dev-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.dev-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.ds{border-left:2px solid var(--terra);padding-left:14px}
+.ds-v{font-family:var(--ff-s);font-size:1.9rem;font-weight:700;color:var(--terra)}
+.ds-l{font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;color:var(--mid);margin-top:3px}
+.trust-logos{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tl{background:var(--warm);border:1px solid #ddd6cc;padding:9px 16px;font-size:.75rem;font-weight:600;color:var(--slate);letter-spacing:.04em}
+.dev-imgs{display:flex;flex-direction:column;gap:4px}
+.dev-imgs img{width:100%;object-fit:cover}
+.dev-imgs img:first-child{aspect-ratio:4/3}
+.dev-imgs img:last-child{aspect-ratio:16/7}
+
+/* CONTACT */
+#contact{background:var(--slate)}
+.ct-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.ct-h2{font-family:var(--ff-s);font-size:clamp(1.8rem,3vw,2.6rem);font-weight:400;color:var(--cream);margin-bottom:10px}
+.ct-body{font-size:.88rem;color:rgba(248,243,236,.45);line-height:1.8;margin-bottom:28px}
+.ct-items{list-style:none}
+.ct-item{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.ci-ico{color:var(--terra);font-size:.95rem;margin-top:2px;flex-shrink:0}
+.ci-lbl{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(248,243,236,.3);margin-bottom:2px}
+.ci-val{font-size:.87rem;color:var(--cream);font-weight:500}
+.ct-btns{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.ct-card{background:rgba(253,250,246,.97);padding:44px 40px;position:relative}
+.ct-card::before{content:'';position:absolute;top:0;left:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--terra),var(--terra-lt))}
+.m-perks{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}
+.mperk{background:rgba(193,83,42,.1);border:1px solid rgba(193,83,42,.25);color:var(--terra);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 11px}
+
+/* FOOTER */
+footer{background:var(--ink);padding:52px 0 26px}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:52px;margin-bottom:40px}
+.ft-brand{font-family:var(--ff-s);font-size:1.4rem;font-weight:700;color:var(--terra)}
+.ft-brand-by{font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(248,243,236,.3);margin-bottom:10px}
+.ft-tag{font-size:.78rem;color:rgba(248,243,236,.32);line-height:1.75;max-width:270px}
+.ft-h{font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin-bottom:16px}
+.ft-links{list-style:none}
+.ft-links li{margin-bottom:9px}
+.ft-links a{font-size:.8rem;color:rgba(248,243,236,.38);transition:color .2s}
+.ft-links a:hover{color:var(--terra)}
+.ft-links span{font-size:.8rem;color:rgba(248,243,236,.3)}
+.ft-bot{border-top:1px solid rgba(255,255,255,.06);padding-top:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.ft-copy{font-size:.7rem;color:rgba(248,243,236,.25)}
+.ft-rera{font-size:.66rem;color:rgba(248,243,236,.25);border:1px solid rgba(255,255,255,.08);padding:5px 11px}
+
+/* FLOATING STRIP */
+.fstrip{display:none;position:fixed;bottom:0;left:0;right:0;z-index:150;background:var(--ink);border-top:1px solid rgba(193,83,42,.25);padding:10px 14px;gap:9px}
+.fb{flex:1;padding:12px;text-align:center;font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.fb-call{background:var(--terra);color:#fff}
+.fb-enq{border:1px solid var(--terra);color:var(--terra)}
+
+/* MODAL */
+.modal-ov{display:none;position:fixed;inset:0;z-index:300;background:rgba(26,20,16,.88);backdrop-filter:blur(8px);align-items:center;justify-content:center}
+.modal-ov.on{display:flex}
+.modal-box{background:var(--warm);max-width:480px;width:92%;padding:44px 40px;position:relative}
+.modal-box::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--terra),var(--terra-lt))}
+.modal-x{position:absolute;top:16px;right:16px;font-size:1.3rem;cursor:pointer;color:var(--mid);transition:color .2s}
+.modal-x:hover{color:var(--ink)}
+.modal-ttl{font-family:var(--ff-s);font-size:1.8rem;font-weight:600;margin-bottom:4px}
+.modal-sub{font-size:.76rem;color:var(--mid);margin-bottom:18px}
+
+/* REVEAL */
+.rev{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rev.on{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .hero-in{grid-template-columns:1fr}
+  .hcard{display:none}
+  .ov-grid,.loc-grid,.ct-grid,.dev-grid{grid-template-columns:1fr}
+  .hl-grid,.pr-grid{grid-template-columns:1fr 1fr}
+  .am-grid{grid-template-columns:repeat(2,1fr)}
+  .kf-grid{grid-template-columns:repeat(3,1fr)}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-template-rows:260px 180px 180px}
+  .gi-0{grid-column:1/3;grid-row:1}
+  .gi-1{grid-column:1;grid-row:2}
+  .gi-2{grid-column:2;grid-row:2}
+  .gi-3{grid-column:1;grid-row:3}
+  .gi-4{grid-column:2;grid-row:3}
+  .ft-grid{grid-template-columns:1fr 1fr}
+  nav{padding:12px 22px}
+  .nav-links,.nav-r{display:none}
+  .ham{display:flex}
+  .con{padding:0 22px}
+  .fstrip{display:flex}
+  body{padding-bottom:54px}
+}
+@media(max-width:640px){
+  .h-specs{grid-template-columns:1fr 1fr}
+  .hl-grid,.pr-grid{grid-template-columns:1fr}
+  .kf-grid{grid-template-columns:repeat(2,1fr)}
+  .sp-grid{grid-template-columns:1fr}
+  .gal-row2{grid-template-columns:1fr 1fr}
+  .am-imgs{grid-template-columns:1fr}
+  .ov-float,.ov-tag{display:none}
+  section{padding:66px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-brand">
+    <div class="nav-brand-top">Heart of</div>
+    <div class="nav-brand-name">HARMONY</div>
+    <div class="nav-brand-by">By CKPC Properties</div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#amenities">Amenities</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#specifications">Specs</a></li>
+    <li><a href="#developer">Developer</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-r">
+    <a href="tel:+918123550685" class="nav-phone">📞 +91 81235 50685</a>
+    <button class="btn-nav" onclick="openModal()">Enquire Now</button>
+  </div>
+  <div class="ham" onclick="openModal()"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg"><img src="img_tower_night.jpeg" alt="Heart of Harmony – Hosur Main Road Bengaluru"/></div>
+  <div class="hero-ov"></div>
+  <div class="hero-in">
+    <div>
+      <div class="hero-rera">RERA No: PRM/KA/RERA/1251/310/PR/310326/008560</div>
+      <div class="h-badge">Bookings Open</div>
+      <p class="h-loc">📍 Hosur Main Road, 10 mins from Silk Board, Bengaluru</p>
+      <h1 class="hero-h1">Discover <em>Harmony</em><br>at the <strong>Heart of</strong><br>South Bengaluru</h1>
+      <p class="h-sub">Designed around light, privacy and panoramic views.</p>
+      <div class="h-specs">
+        <div class="h-spec"><span class="h-spec-v">2B+G+24</span><span class="h-spec-l">Floors</span></div>
+        <div class="h-spec"><span class="h-spec-v">137</span><span class="h-spec-l">Exclusive Residences</span></div>
+        <div class="h-spec"><span class="h-spec-v">Zero</span><span class="h-spec-l">Common Walls</span></div>
+        <div class="h-spec"><span class="h-spec-v">84%</span><span class="h-spec-l">Open Space</span></div>
+        <div class="h-spec"><span class="h-spec-v">270°</span><span class="h-spec-l">Panoramic Views</span></div>
+        <div class="h-spec"><span class="h-spec-v">400 m</span><span class="h-spec-l">From Metro</span></div>
+      </div>
+      <div class="h-acts">
+        <button class="btn-p" onclick="openModal()">Enquire Now</button>
+        <button class="btn-o" onclick="document.getElementById('overview').scrollIntoView({behavior:'smooth'})">Explore Project</button>
+      </div>
+      <p class="h-disc">*Artistic impressions only. Price, specifications & features subject to change without notice.</p>
+    </div>
+    <!-- Desktop card -->
+    <div class="hcard">
+      <div class="hc-eye">Exclusive Launch Price</div>
+      <div class="hc-ttl">Book Your Residence</div>
+      <div class="hc-sub">3, 3.5 &amp; 4 Bed Signature Residences from ₹2.43 Cr*</div>
+      <div class="frow">
+        <div class="fw"><input type="text" placeholder=" " id="h-nm"/><label for="h-nm">Full Name</label></div>
+        <div class="fw"><input type="tel" placeholder=" " id="h-ph"/><label for="h-ph">Phone</label></div>
+      </div>
+      <div class="fw"><input type="email" placeholder=" " id="h-em"/><label for="h-em">Email Address</label></div>
+      <div class="fw">
+        <select>
+          <option value="">Select Configuration</option>
+          <option>3 Bed – Classic (1,786–1,824 sq.ft)</option>
+          <option>3 Bed – Premium (1,990–2,042 sq.ft)</option>
+          <option>3 Bed – Luxe (2,171–2,189 sq.ft)</option>
+          <option>4 Bed – Grande (2,550–2,572 sq.ft)</option>
+        </select>
+      </div>
+      <button class="fsub" onclick="submitForm(this)">Submit Enquiry →</button>
+      <div class="hc-perks">
+        <span class="perk">Instant Callback</span>
+        <span class="perk">Free Site Visit</span>
+        <span class="perk">Best Price</span>
+      </div>
+      <p class="fdis">By submitting you agree to be contacted by our sales team. This does not constitute a legal offer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-in">
+    <span class="t-item">RERA Approved</span><span class="t-sep">◆</span>
+    <span class="t-item">3, 3.5 &amp; 4 Bed Signature Residences</span><span class="t-sep">◆</span>
+    <span class="t-item">Exclusive Launch Price ₹2.43 Cr*</span><span class="t-sep">◆</span>
+    <span class="t-item">Hosur Main Road — 10 Mins from Silk Board</span><span class="t-sep">◆</span>
+    <span class="t-item">400 m from Kudlu Gate Metro</span><span class="t-sep">◆</span>
+    <span class="t-item">84% Open Space · Zero Common Walls · 270° Views</span><span class="t-sep">◆</span>
+    <span class="t-item">RERA Approved</span><span class="t-sep">◆</span>
+    <span class="t-item">3, 3.5 &amp; 4 Bed Signature Residences</span><span class="t-sep">◆</span>
+    <span class="t-item">Exclusive Launch Price ₹2.43 Cr*</span><span class="t-sep">◆</span>
+    <span class="t-item">Hosur Main Road — 10 Mins from Silk Board</span><span class="t-sep">◆</span>
+    <span class="t-item">400 m from Kudlu Gate Metro</span><span class="t-sep">◆</span>
+    <span class="t-item">84% Open Space · Zero Common Walls · 270° Views</span><span class="t-sep">◆</span>
+  </div>
+</div>
+
+<!-- KEY FACTS -->
+<div id="keyfacts">
+  <div class="kf-grid">
+    <div class="kf"><span class="kf-v">2B+G+24</span><span class="kf-l">Floors</span></div>
+    <div class="kf"><span class="kf-v">137</span><span class="kf-l">Exclusive Residences<br>Just 6 per floor</span></div>
+    <div class="kf"><span class="kf-v">Zero</span><span class="kf-l">Common Walls</span></div>
+    <div class="kf"><span class="kf-v">84%</span><span class="kf-l">Open Space</span></div>
+    <div class="kf"><span class="kf-v">270°</span><span class="kf-l">Panoramic Views</span></div>
+    <div class="kf"><span class="kf-v">150 ft</span><span class="kf-l">Offset from<br>Boundary Wall</span></div>
+  </div>
+</div>
+
+<!-- OVERVIEW -->
+<section id="overview">
+  <div class="con">
+    <div class="ov-grid">
+      <div class="rev">
+        <div class="eye">About the Project</div>
+        <h2 class="sec-h2">HARMONY, Reserved<br>for the <em>Few</em></h2>
+        <div class="div"></div>
+        <p class="ov-body">Rising on Hosur Main Road, just 10 minutes from Silk Board, Heart of Harmony is a high-rise community designed for like-minded families who value thoughtful living and an uncompromising attention to detail.</p>
+        <p class="ov-body">With just 137 exclusive residences across 24 floors — only 6 per floor — every home enjoys complete privacy, zero common walls, and sweeping 270° panoramic views. Open-to-sky garden decks every three floors bring nature right to your doorstep.</p>
+        <div class="ov-feat-row">
+          <div class="ov-feat">Grand double-height lobby on the ground floor</div>
+          <div class="ov-feat">Amenities thoughtfully spread across ground and terrace levels</div>
+          <div class="ov-feat">150 ft offset from boundary wall to tower</div>
+          <div class="ov-feat">Vehicle-free podium</div>
+          <div class="ov-feat">Basement access right near the entrance</div>
+          <div class="ov-feat">At the triad of delight: 400 m from the Metro, right on NH48, minutes from lifestyle hubs</div>
+        </div>
+        <div class="ov-pills">
+          <div class="pill"><div class="pill-v">137</div><div class="pill-l">Exclusive Residences</div></div>
+          <div class="pill"><div class="pill-v">84%</div><div class="pill-l">Open &amp; Green Space</div></div>
+          <div class="pill"><div class="pill-v">150 ft</div><div class="pill-l">Boundary Offset</div></div>
+        </div>
+        <button class="btn-p" style="margin-top:30px" onclick="openModal()">Download Brochure</button>
+      </div>
+      <div class="ov-imgs rev">
+        <img class="ov-main" src="img_tower_portrait.jpeg" alt="Heart of Harmony Tower"/>
+        <img class="ov-float" src="img_lobby.jpeg" alt="Grand Double-Height Lobby"/>
+        <div class="ov-tag"><div class="ov-tag-big">G+24</div><div class="ov-tag-sm">Floors</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" style="padding:72px 0">
+  <div class="con">
+    <div class="eye" style="color:rgba(248,243,236,.45)">Project Gallery</div>
+    <div class="gal-h">Harmony in Every <em style="font-style:italic;color:var(--terra)">Detail</em></div>
+    <div class="gal-sub">Artist's impressions — indicative only</div>
+    <div class="gal-grid rev">
+      <div class="gi gi-0"><img src="img_tower_sunset.jpeg" alt="Heart of Harmony — Tower with Metro"/><div class="gi-cap">Aerial View · Hosur Main Road</div></div>
+      <div class="gi gi-1"><img src="img_facade_closeup.jpeg" alt="Facade Detail"/><div class="gi-cap">Designed Around Light &amp; Privacy</div></div>
+      <div class="gi gi-2"><img src="img_pool.jpeg" alt="Swimming Pool"/><div class="gi-cap">Pool · Paddle Pool · Lazy Pool</div></div>
+      <div class="gi gi-3"><img src="img_lobby.jpeg" alt="Grand Lobby"/><div class="gi-cap">Grand Double-Height Lobby</div></div>
+      <div class="gi gi-4"><img src="img_seating_plaza.jpeg" alt="Seating Plaza"/><div class="gi-cap">Seating Plaza · Sundowner Firepit</div></div>
+    </div>
+    <div class="gal-row2 rev">
+      <img src="img_terrace_garden.jpeg" alt="Open-to-sky Garden Deck"/>
+      <img src="img_sports_court.jpeg" alt="Play Courts"/>
+      <img src="img_balconies.jpeg" alt="Balcony Views"/>
+      <img src="img_retail_podium.jpeg" alt="Podium Level"/>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section id="highlights">
+  <div class="con">
+    <div class="eye">Why Heart of Harmony</div>
+    <h2 class="sec-h2">HARMONY in Everyday <em>Experience</em></h2>
+    <div class="div"></div>
+    <div class="hl-grid rev">
+      <div class="hl"><div class="hl-num">01</div><div class="hl-ico">🏛️</div><div class="hl-ttl">Grand Double-Height Lobby</div><div class="hl-body">A sweeping double-height lobby on the ground floor creates a hotel-like arrival experience for residents every single day.</div></div>
+      <div class="hl"><div class="hl-num">02</div><div class="hl-ico">🌿</div><div class="hl-ttl">Open-to-Sky Garden Decks</div><div class="hl-body">Open-to-sky garden decks every three floors — private green sanctuaries that bring nature to every resident's doorstep.</div></div>
+      <div class="hl"><div class="hl-num">03</div><div class="hl-ico">🚇</div><div class="hl-ttl">The Triad of Delight</div><div class="hl-body">400 m from Kudlu Gate Metro, right on NH48, and minutes from Koramangala, HSR Layout and Electronic City.</div></div>
+      <div class="hl"><div class="hl-num">04</div><div class="hl-ico">🔒</div><div class="hl-ttl">Zero Common Walls</div><div class="hl-body">Every single residence is designed so that no wall is shared with a neighbour — delivering complete acoustic and visual privacy.</div></div>
+      <div class="hl"><div class="hl-num">05</div><div class="hl-ico">🚗</div><div class="hl-ttl">Vehicle-Free Podium</div><div class="hl-body">Basement access is right near the entrance — so the entire podium stays serene, safe, and car-free for residents and children.</div></div>
+      <div class="hl"><div class="hl-num">06</div><div class="hl-ico">📐</div><div class="hl-ttl">150 ft Tower Offset</div><div class="hl-body">The tower is set 150 ft from the boundary wall — delivering exceptional light, ventilation and expansive open vistas from every unit.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="con">
+    <div class="eye" style="color:var(--terra)">Transparent Pricing</div>
+    <h2 class="sec-h2" style="color:var(--cream)">Choose Your <em style="color:rgba(248,243,236,.4)">Signature</em> Residence</h2>
+    <div class="div"></div>
+    <div class="pr-grid rev">
+      <div class="pc">
+        <div class="pc-label">3 BED</div>
+        <div class="pc-type">Classic</div>
+        <div class="pc-size">1,786 – 1,824 sq.ft (Saleable)</div>
+        <div class="pc-amt">₹2.43 Cr<sup style="font-size:1.1rem;font-weight:300">*</sup></div>
+        <div class="pc-from">Exclusive launch price onwards</div>
+        <ul class="pc-feats">
+          <li>3 bedrooms with attached bathrooms</li>
+          <li>Private garden on select floors</li>
+          <li>Carpet area: 1,141 sq.ft</li>
+          <li>Balcony, utility & vestibule: 103 sq.ft</li>
+          <li>Vitrified tile flooring throughout</li>
+          <li>6 kW power supply</li>
+        </ul>
+        <button class="pc-btn" onclick="openModal()">Get Price Breakup →</button>
+      </div>
+      <div class="pc">
+        <div class="pc-label">3 BED</div>
+        <div class="pc-type">Premium &amp; Luxe</div>
+        <div class="pc-size">1,990 – 2,189 sq.ft (Saleable)</div>
+        <div class="pc-amt">₹3.10 Cr<sup style="font-size:1.1rem;font-weight:300">*</sup></div>
+        <div class="pc-from">Onwards (indicative)</div>
+        <ul class="pc-feats">
+          <li>Larger living &amp; dining areas</li>
+          <li>Walk-in wardrobe in master bedroom</li>
+          <li>Countertop washbasin — granite top</li>
+          <li>Jaquar / Kohler CP fittings</li>
+          <li>USB sockets &amp; footlights — all rooms</li>
+          <li>7 kW power supply (with study)</li>
+        </ul>
+        <button class="pc-btn" onclick="openModal()">Get Price Breakup →</button>
+      </div>
+      <div class="pc">
+        <div class="pc-label">4 BED</div>
+        <div class="pc-type">Grande</div>
+        <div class="pc-size">2,550 – 2,572 sq.ft (Saleable)</div>
+        <div class="pc-amt">₹3.95 Cr<sup style="font-size:1.1rem;font-weight:300">*</sup></div>
+        <div class="pc-from">Onwards (indicative)</div>
+        <ul class="pc-feats">
+          <li>4 bedrooms + dedicated office room</li>
+          <li>Expansive 21'3"×16'6" living space</li>
+          <li>2 balconies + private garden</li>
+          <li>Shower partition in master toilet</li>
+          <li>Carpet area: 1,632 sq.ft</li>
+          <li>8 kW power supply</li>
+        </ul>
+        <button class="pc-btn" onclick="openModal()">Get Price Breakup →</button>
+      </div>
+    </div>
+    <p class="pr-note">*Exclusive launch price. GST, stamp duty &amp; registration charges extra. Subject to change. Artist's impressions only.</p>
+    <div style="text-align:center;margin-top:28px">
+      <button class="btn-p" onclick="openModal()">Enquire for Detailed Costing &amp; Payment Plan</button>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES -->
+<section id="amenities">
+  <div class="con">
+    <div class="eye">World-class Amenities</div>
+    <h2 class="sec-h2">HARMONY in Indulgence,<br>Wellness &amp; <em>Social Living</em></h2>
+    <div class="div"></div>
+    <div class="am-tabs">
+      <button class="tab on" onclick="showTab('ind',this)">Indulgence</button>
+      <button class="tab" onclick="showTab('wel',this)">Wellness &amp; Play</button>
+      <button class="tab" onclick="showTab('soc',this)">Social Experience</button>
+      <button class="tab" onclick="showTab('rel',this)">Relaxation</button>
+    </div>
+    <div class="am-sec on" id="tab-ind">
+      <div class="am-grid rev">
+        <div class="ac"><div class="ac-ico">🏊</div><div class="ac-nm">Swimming Pool</div></div>
+        <div class="ac"><div class="ac-ico">🛶</div><div class="ac-nm">Paddle Pool</div></div>
+        <div class="ac"><div class="ac-ico">💧</div><div class="ac-nm">Lazy Pool</div></div>
+        <div class="ac"><div class="ac-ico">🧖</div><div class="ac-nm">Spa</div></div>
+        <div class="ac"><div class="ac-ico">♨️</div><div class="ac-nm">Sauna &amp; Steam</div></div>
+        <div class="ac"><div class="ac-ico">🧊</div><div class="ac-nm">Ice Bath</div></div>
+        <div class="ac"><div class="ac-ico">🌇</div><div class="ac-nm">Open-to-sky Garden Decks<br><small style="font-size:.7rem;color:var(--mid)">every 3 floors</small></div></div>
+        <div class="ac"><div class="ac-ico">🌅</div><div class="ac-nm">Pool Sun Deck</div></div>
+      </div>
+    </div>
+    <div class="am-sec" id="tab-wel">
+      <div class="am-grid rev">
+        <div class="ac"><div class="ac-ico">🏋️</div><div class="ac-nm">Gymnasium</div></div>
+        <div class="ac"><div class="ac-ico">🏃</div><div class="ac-nm">Jogging Track</div></div>
+        <div class="ac"><div class="ac-ico">🚴</div><div class="ac-nm">Bicycle Track</div></div>
+        <div class="ac"><div class="ac-ico">🏀</div><div class="ac-nm">Basketball Practice Court</div></div>
+        <div class="ac"><div class="ac-ico">🏓</div><div class="ac-nm">Pickleball</div></div>
+        <div class="ac"><div class="ac-ico">🧗</div><div class="ac-nm">Rock Climbing Wall</div></div>
+        <div class="ac"><div class="ac-ico">🏐</div><div class="ac-nm">Play Courts</div></div>
+        <div class="ac"><div class="ac-ico">🏋️‍♀️</div><div class="ac-nm">Outdoor Gym</div></div>
+        <div class="ac"><div class="ac-ico">🎠</div><div class="ac-nm">Tot Lot</div></div>
+        <div class="ac"><div class="ac-ico">🎱</div><div class="ac-nm">Indoor Games</div></div>
+      </div>
+    </div>
+    <div class="am-sec" id="tab-soc">
+      <div class="am-grid rev">
+        <div class="ac"><div class="ac-ico">🏛️</div><div class="ac-nm">Arrival Court</div></div>
+        <div class="ac"><div class="ac-ico">🎭</div><div class="ac-nm">Amphitheatre</div></div>
+        <div class="ac"><div class="ac-ico">🎉</div><div class="ac-nm">Banquet Hall<br><small style="font-size:.7rem;color:var(--mid)">with kitchen &amp; pre-function area</small></div></div>
+        <div class="ac"><div class="ac-ico">🗿</div><div class="ac-nm">Sculpture Court</div></div>
+        <div class="ac"><div class="ac-ico">🪑</div><div class="ac-nm">Seating Plaza</div></div>
+        <div class="ac"><div class="ac-ico">🔥</div><div class="ac-nm">Sundowner Firepit</div></div>
+        <div class="ac"><div class="ac-ico">💼</div><div class="ac-nm">Co-working Space</div></div>
+        <div class="ac"><div class="ac-ico">🏟️</div><div class="ac-nm">Multipurpose Room</div></div>
+        <div class="ac"><div class="ac-ico">🛒</div><div class="ac-nm">Convenience Store (Provision)</div></div>
+      </div>
+    </div>
+    <div class="am-sec" id="tab-rel">
+      <div class="am-grid rev">
+        <div class="ac"><div class="ac-ico">👣</div><div class="ac-nm">Reflexology Path</div></div>
+        <div class="ac"><div class="ac-ico">🌠</div><div class="ac-nm">Star Gazing Deck</div></div>
+        <div class="ac"><div class="ac-ico">🐾</div><div class="ac-nm">Paw Park</div></div>
+        <div class="ac"><div class="ac-ico">🌿</div><div class="ac-nm">Nature Trail</div></div>
+        <div class="ac"><div class="ac-ico">🎲</div><div class="ac-nm">Indoor Games</div></div>
+        <div class="ac"><div class="ac-ico">⛰️</div><div class="ac-nm">Lawn with Mounds</div></div>
+        <div class="ac"><div class="ac-ico">🌳</div><div class="ac-nm">Tree Court Plaza</div></div>
+        <div class="ac"><div class="ac-ico">💧</div><div class="ac-nm">Signature Water Feature</div></div>
+      </div>
+    </div>
+    <div class="am-imgs rev">
+      <img src="img_pool.jpeg" alt="Swimming Pool"/>
+      <img src="img_terrace_garden.jpeg" alt="Open-to-sky Garden Deck"/>
+      <img src="img_seating_plaza.jpeg" alt="Sundowner Seating Plaza"/>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="con">
+    <div class="eye">Prime Location</div>
+    <h2 class="sec-h2">At the Heart of<br>South <em>Bengaluru</em></h2>
+    <div class="div"></div>
+    <div class="loc-grid">
+      <div class="rev">
+        <div class="loc-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.6!2d77.6432!3d12.9077!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae13d7a4000001%3A0x0!2sHosur+Main+Road%2C+Bengaluru+560068!5e0!3m2!1sen!2sin!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <button class="btn-p" style="width:100%;margin-top:10px;text-align:center" onclick="openModal()">📍 Book a Free Site Visit</button>
+      </div>
+      <div class="rev">
+        <p class="cat-head">Transport</p>
+        <ul class="conn-list">
+          <li class="conn-item"><span><div class="conn-name">Kudlu Gate Metro Station</div><div class="conn-dist">Same road</div></span><span class="conn-time">400 m</span></li>
+          <li class="conn-item"><span><div class="conn-name">Hongasandra Metro Station</div></span><span class="conn-time">1.5 km</span></li>
+          <li class="conn-item"><span><div class="conn-name">Silk Board Junction</div></span><span class="conn-time">10 mins</span></li>
+        </ul>
+        <p class="cat-head">Tech &amp; Business Hubs</p>
+        <ul class="conn-list">
+          <li class="conn-item"><span><div class="conn-name">Infosys Campus</div></span><span class="conn-time">6.4 km</span></li>
+          <li class="conn-item"><span><div class="conn-name">TCS</div></span><span class="conn-time">7.2 km</span></li>
+          <li class="conn-item"><span><div class="conn-name">Accenture</div></span><span class="conn-time">8.2 km</span></li>
+          <li class="conn-item"><span><div class="conn-name">360° Business Park (By CKPC)</div></span><span class="conn-time">8.6 km</span></li>
+          <li class="conn-item"><span><div class="conn-name">Wipro Campus</div></span><span class="conn-time">10 km</span></li>
+        </ul>
+        <p class="cat-head">Hospitals</p>
+        <ul class="conn-list">
+          <li class="conn-item"><span><div class="conn-name">Medfluence Best Healthcare</div></span><span class="conn-time">1.2 km</span></li>
+          <li class="conn-item"><span><div class="conn-name">Prashanth Hospital</div></span><span class="conn-time">2.6 km</span></li>
+          <li class="conn-item"><span><div class="conn-name">Narayana Multispeciality Hospital</div></span><span class="conn-time">2.6 km</span></li>
+        </ul>
+        <p class="cat-head">Schools</p>
+        <ul class="conn-list">
+          <li class="conn-item"><span><div class="conn-name">VIBGYOR School</div></span><span class="conn-time">2.9 km</span></li>
+          <li class="conn-item"><span><div class="conn-name">National Public School</div></span><span class="conn-time">3.7 km</span></li>
+        </ul>
+        <p class="cat-head">Leisure &amp; Nature</p>
+        <ul class="conn-list">
+          <li class="conn-item"><span><div class="conn-name">Garvebhavipalya Lake</div></span><span class="conn-time">500 m</span></li>
+          <li class="conn-item"><span><div class="conn-name">Nexus Mall, Koramangala</div></span><span class="conn-time">6.7 km</span></li>
+        </ul>
+        <div class="loc-tags">
+          <span class="loc-tag">Metro Connectivity</span><span class="loc-tag">Top Schools</span><span class="loc-tag">IT Corridors</span><span class="loc-tag">Malls</span><span class="loc-tag">Hospitals</span><span class="loc-tag">NH48</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIFICATIONS -->
+<section id="specifications">
+  <div class="con">
+    <div class="eye" style="color:var(--terra)">Construction Quality</div>
+    <h2 class="sec-h2" style="color:var(--cream)">HARMONY in the <em style="color:rgba(248,243,236,.38)">Finer Details</em></h2>
+    <div class="div"></div>
+    <div class="sp-grid rev">
+      <div class="sc">
+        <div class="sc-h">Structure &amp; Floor Finishes</div>
+        <ul class="sc-list">
+          <li><strong>Foundation</strong>RCC framed structure building</li>
+          <li><strong>Walls</strong>Combination of RCC and blockwork</li>
+          <li><strong>Living / Bedrooms</strong>Vitrified tiles of reputed make</li>
+          <li><strong>Balcony / Utility</strong>Antiskid vitrified tiles of reputed make</li>
+          <li><strong>Toilets</strong>Antiskid vitrified tiles; glazed dadoing to false ceiling</li>
+          <li><strong>Lobby (GF)</strong>Marble — grand entrance</li>
+          <li><strong>Staircase</strong>Granite / Restile</li>
+          <li><strong>Exterior</strong>Texture + weatherproof paint combination</li>
+          <li><strong>Interior</strong>Premium emulsion for walls; OBD for ceilings</li>
+        </ul>
+      </div>
+      <div class="sc">
+        <div class="sc-h">Doors, Windows &amp; Fittings</div>
+        <ul class="sc-list">
+          <li><strong>Main Door</strong>Teak / Hardwood frame — polished veneer both sides</li>
+          <li><strong>Bedroom Doors</strong>Beechwood frame — laminate finish</li>
+          <li><strong>Windows</strong>UPVC sliding, 3-track — clear glass + mosquito mesh</li>
+          <li><strong>Balcony</strong>UPVC sliding, 3-track — toughened glass + mosquito mesh</li>
+          <li><strong>Ventilators</strong>UPVC with glass louvers &amp; exhaust provision</li>
+          <li><strong>Balcony Railing</strong>Stainless steel with laminated glass</li>
+          <li><strong>CP &amp; Sanitary</strong>Jaquar / Kohler or equivalent</li>
+          <li><strong>Master Toilet</strong>Countertop washbasin — granite top, shower partition</li>
+        </ul>
+      </div>
+      <div class="sc">
+        <div class="sc-h">Electrical &amp; Technology</div>
+        <ul class="sc-list">
+          <li><strong>Wiring</strong>Concealed PVC copper — modular switches</li>
+          <li><strong>USB Sockets</strong>All bedrooms &amp; living room</li>
+          <li><strong>Footlights</strong>All bedrooms</li>
+          <li><strong>TV Points</strong>Living room + all bedrooms</li>
+          <li><strong>Data Points</strong>Living room + master bedroom</li>
+          <li><strong>AC Provision</strong>Split AC — living/dining + all bedrooms</li>
+          <li><strong>Power Supply</strong>3 Bed: 6 kW | 3 Bed+Study: 7 kW | 4 Bed: 8 kW</li>
+          <li><strong>Power Backup</strong>100% — flats, common areas, lifts &amp; pumps</li>
+        </ul>
+      </div>
+      <div class="sc">
+        <div class="sc-h">Safety, Lifts &amp; Sustainability</div>
+        <ul class="sc-list">
+          <li><strong>Passenger Lifts</strong>3 nos. × 8-pax — reputed make</li>
+          <li><strong>Service Lift</strong>1 no. × 13-pax — reputed make</li>
+          <li><strong>False Ceiling</strong>Grid type in toilets; gypsum in lift lobby</li>
+          <li><strong>Video Door Phone</strong>With digital lock for main door</li>
+          <li><strong>CCTV</strong>All common areas covered</li>
+          <li><strong>WTP</strong>Treated water supply for domestic use</li>
+          <li><strong>STP</strong>Sewage treated; recycled for flushing &amp; landscaping</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEVELOPER -->
+<section id="developer">
+  <div class="con">
+    <div class="dev-grid">
+      <div class="rev">
+        <div class="eye">The Developer</div>
+        <h2 class="sec-h2">CKPC Properties —<br>Trusted by Global <em>Industry Leaders</em></h2>
+        <div class="div"></div>
+        <p class="ov-body">CKPC Properties is one of South India's most respected real estate developers, with a proven legacy of delivering landmark commercial and residential projects. Their commercial portfolio hosts world-class corporations, while their residential projects redefine premium urban living.</p>
+        <div class="dev-stats">
+          <div class="ds"><div class="ds-v">8M</div><div class="ds-l">Sq.Ft. Completed<br>Office Space</div></div>
+          <div class="ds"><div class="ds-v">5M</div><div class="ds-l">Sq.Ft. Currently<br>Under Development</div></div>
+          <div class="ds"><div class="ds-v">1.4M</div><div class="ds-l">Sq.Ft. Signed by<br>TCS Alone</div></div>
+        </div>
+        <p class="ov-body" style="margin-top:20px">One of India's largest lease agreements: TCS signs 1.4M sq.ft at Tower 5, 360° Business Park — Electronic City.</p>
+        <div class="trust-logos">
+          <div class="tl">SIEMENS</div>
+          <div class="tl">BOSCH</div>
+          <div class="tl">TCS</div>
+          <div class="tl">MERCK</div>
+          <div class="tl">CONTINENTAL</div>
+          <div class="tl">ROCKWELL AUTOMATION</div>
+          <div class="tl">SYNGENE</div>
+          <div class="tl">MANIPAL HOSPITALS</div>
+        </div>
+      </div>
+      <div class="dev-imgs rev">
+        <img src="img_hero_banner.jpeg" alt="Heart of Harmony — South Bengaluru"/>
+        <img src="img_facade_closeup.jpeg" alt="Building Detail"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="con">
+    <div class="ct-grid">
+      <div class="rev">
+        <div class="eye" style="color:var(--terra)">Get in Touch</div>
+        <div class="ct-h2">Let's Find Your<br>Perfect Residence</div>
+        <p class="ct-body">Our sales team is available 7 days a week to walk you through unit options, pricing, floor plans, and to arrange complimentary site visits.</p>
+        <ul class="ct-items">
+          <li class="ct-item">
+            <span class="ci-ico">📍</span>
+            <div><div class="ci-lbl">Project Address</div><div class="ci-val">Hosur Main Road, Bengaluru – 560 068<br><span style="font-size:.75rem;color:rgba(248,243,236,.38)">(10 mins from Silk Board Junction)</span></div></div>
+          </li>
+          <li class="ct-item">
+            <span class="ci-ico">📞</span>
+            <div><div class="ci-lbl">Sales Hotline</div><div class="ci-val"><a href="tel:+918123550685">+91 81235 50685</a></div></div>
+          </li>
+          <li class="ct-item">
+            <span class="ci-ico">✉️</span>
+            <div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:info@irishomes.in">info@irishomes.in</a></div></div>
+          </li>
+          <li class="ct-item">
+            <span class="ci-ico">⏰</span>
+            <div><div class="ci-lbl">Office Hours</div><div class="ci-val">Monday – Sunday, 9 AM – 7 PM</div></div>
+          </li>
+        </ul>
+        <div class="ct-btns">
+          <a href="tel:+918123550685" class="btn-p" style="display:inline-block">📞 Call Now</a>
+          <a href="https://wa.me/918123550685?text=Hi%2C%20I%20want%20to%20know%20more%20about%20Heart%20of%20Harmony%20by%20CKPC%20Properties" target="_blank" class="btn-o" style="display:inline-block">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div class="ct-card rev">
+        <div class="hc-eye">Enquire Now</div>
+        <div class="hc-ttl">Get Instant Callback</div>
+        <div class="hc-sub">Register interest &amp; unlock exclusive launch offers</div>
+        <div class="m-perks">
+          <span class="mperk">Instant Callback</span>
+          <span class="mperk">Free Site Visit</span>
+          <span class="mperk">Best Price</span>
+        </div>
+        <div class="frow">
+          <div class="fw"><input type="text" placeholder=" " id="c-nm"/><label for="c-nm">Full Name</label></div>
+          <div class="fw"><input type="tel" placeholder=" " id="c-ph"/><label for="c-ph">Phone</label></div>
+        </div>
+        <div class="fw"><input type="email" placeholder=" " id="c-em"/><label for="c-em">Email Address</label></div>
+        <div class="fw">
+          <select>
+            <option value="">Select Configuration</option>
+            <option>3 Bed – Classic (1,786–1,824 sq.ft)</option>
+            <option>3 Bed – Premium (1,990–2,042 sq.ft)</option>
+            <option>3 Bed – Luxe (2,171–2,189 sq.ft)</option>
+            <option>4 Bed – Grande (2,550–2,572 sq.ft)</option>
+          </select>
+        </div>
+        <div class="fw">
+          <select><option value="">Purpose of Purchase</option><option>Self Use</option><option>Investment</option></select>
+        </div>
+        <button class="fsub" onclick="submitForm(this)">Send Enquiry →</button>
+        <p class="fdis" style="margin-top:12px">By submitting I consent to being contacted by the sales team regarding Heart of Harmony by CKPC Properties. This supersedes any DNC/NDNC registration.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="con">
+    <div class="ft-grid">
+      <div>
+        <div class="ft-brand">HEART OF HARMONY</div>
+        <div class="ft-brand-by">By CKPC Properties</div>
+        <p class="ft-tag">An exclusive high-rise residential community on Hosur Main Road, Bengaluru — designed for families who value thoughtful living and uncompromising quality.</p>
+        <p style="font-size:.66rem;color:rgba(248,243,236,.22);margin-top:14px">RERA No: PRM/KA/RERA/1251/310/PR/310326/008560</p>
+      </div>
+      <div>
+        <div class="ft-h">Quick Links</div>
+        <ul class="ft-links">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#specifications">Specifications</a></li>
+          <li><a href="#developer">Developer</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-h">Contact</div>
+        <ul class="ft-links">
+          <li><a href="tel:+918123550685">+91 81235 50685</a></li>
+          <li><a href="mailto:info@irishomes.in">info@irishomes.in</a></li>
+          <li><a href="https://wa.me/918123550685" target="_blank">WhatsApp Us</a></li>
+          <li><span>Hosur Main Road, Bengaluru – 560 068</span></li>
+          <li><span>Mon – Sun: 9 AM – 7 PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <div class="ft-copy">© 2026 Heart of Harmony by CKPC Properties. All rights reserved. | <a href="#" style="color:rgba(248,243,236,.25)">Privacy Policy</a></div>
+      <div class="ft-rera">RERA: PRM/KA/RERA/1251/310/PR/310326/008560</div>
+    </div>
+    <p style="font-size:.6rem;color:rgba(248,243,236,.16);margin-top:18px;line-height:1.65">Disclaimer: This document is for general information only and is not to be construed as a legal offering. All information and visuals contained herein, including artist's impressions, are indicative in nature. Interested parties should independently verify all information before making any purchase decision. Prices, specifications, plans and amenities are subject to change. The provision of amenities shall be operational only upon project completion and obtaining necessary approvals. Subject to the Real Estate (Regulation and Development) Act, 2016.</p>
+  </div>
+</footer>
+
+<!-- FLOATING STRIP -->
+<div class="fstrip" id="fstrip">
+  <a href="tel:+918123550685" class="fb fb-call">📞 Call Now</a>
+  <button class="fb fb-enq" onclick="openModal()">Enquire Now</button>
+</div>
+
+<!-- MODAL -->
+<div class="modal-ov" id="modal" onclick="closeBg(event)">
+  <div class="modal-box">
+    <div class="modal-x" onclick="closeModal()">✕</div>
+    <div class="modal-ttl">Unlock Exclusive Offer</div>
+    <div class="modal-sub">Register interest — our team responds within 30 minutes</div>
+    <div class="m-perks">
+      <span class="mperk">Instant Callback</span>
+      <span class="mperk">Free Site Visit</span>
+      <span class="mperk">Best Price</span>
+    </div>
+    <div class="frow">
+      <div class="fw"><input type="text" placeholder=" " id="m-nm"/><label for="m-nm">Full Name</label></div>
+      <div class="fw"><input type="tel" placeholder=" " id="m-ph"/><label for="m-ph">Phone</label></div>
+    </div>
+    <div class="fw"><input type="email" placeholder=" " id="m-em"/><label for="m-em">Email Address</label></div>
+    <div class="fw">
+      <select>
+        <option value="">Select Configuration</option>
+        <option>3 Bed – Classic (1,786–1,824 sq.ft)</option>
+        <option>3 Bed – Premium (1,990–2,042 sq.ft)</option>
+        <option>3 Bed – Luxe (2,171–2,189 sq.ft)</option>
+        <option>4 Bed – Grande (2,550–2,572 sq.ft)</option>
+      </select>
+    </div>
+    <button class="fsub" onclick="submitForm(this)">Submit Enquiry →</button>
+    <p class="fdis" style="margin-top:10px">By submitting, you consent to being contacted by our sales team regarding Heart of Harmony by CKPC Properties.</p>
+  </div>
+</div>
+
+<script>
+function openModal(){document.getElementById('modal').classList.add('on');document.body.style.overflow='hidden'}
+function closeModal(){document.getElementById('modal').classList.remove('on');document.body.style.overflow=''}
+function closeBg(e){if(e.target===document.getElementById('modal'))closeModal()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()})
+function submitForm(btn){
+  const o=btn.textContent;
+  btn.textContent='✔ Thank You! We\'ll Call You Shortly';
+  btn.style.background='#2a6a3a';
+  setTimeout(()=>{btn.textContent=o;btn.style.background='';closeModal()},3500);
+}
+function showTab(id,el){
+  document.querySelectorAll('.am-sec').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('on'));
+  document.getElementById('tab-'+id).classList.add('on');
+  el.classList.add('on');
+}
+const io=new IntersectionObserver(entries=>{
+  entries.forEach((e,i)=>{
+    if(e.isIntersecting){e.target.style.transitionDelay=(i%4)*.08+'s';e.target.classList.add('on');io.unobserve(e.target)}
+  });
+},{threshold:.1});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').style.padding=window.scrollY>80?'9px 48px':'14px 48px';
+});
+</script>
+</body>
+</html>
